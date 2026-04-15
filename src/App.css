@@ -1,0 +1,42 @@
+body {
+  background: linear-gradient(to right, #667eea, #764ba2);
+  font-family: Arial;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  font-size: 28px;
+  font-weight: bold;
+  background: white;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+.reset {
+  width: 150px;
+  height: 40px;
+  font-size: 16px;
+  background: #ff4b5c;
+  color: white;
+}
